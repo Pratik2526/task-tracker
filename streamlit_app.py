@@ -24,10 +24,14 @@ def register():
             "password": password
         })
 
-        if resp.status_code == 201:
-            st.success("Registration successful!")
+        # if resp.status_code == 201:
+        #     st.success("Registration successful!")
+        # else:
+        #     st.error(resp.json())
+        if resp.status_code != 200:
+            st.error(f"Backend Error {resp.status_code}: {resp.text}")
         else:
-            st.error(resp.json())
+            st.success("Success!")
 
 
 def login():

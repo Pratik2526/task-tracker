@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_URL = "http://localhost:8000/api"
+API_URL = 'https://task-tracker-5el8.onrender.com/api'
 
 # ✅ Initialize session
 if 'token' not in st.session_state:

@@ -52,7 +52,9 @@ def login():
             st.success("Login successful!")
             st.rerun()
         else:
-            st.error("Login failed: " + str(resp.json()))
+            # st.error("Login failed: " + str(resp.json()))
+            st.error(f"Login failed with status {resp.status_code}")
+            st.write(resp.text)
 
 
 def logout():
